@@ -1,0 +1,23 @@
+TECHNICAL REQUIREMENTS - PORTFOLIO AI EXPERT
+
+Framework : Next.js 14+ (App Router), Tailwind CSS, Lucide React (icons).
+
+Architecture : * Single Page avec navigation "Smooth Scroll".
+
+Composants réutilisables pour les cartes de projets.
+
+Data Structure : Le site doit être piloté par un fichier de configuration (JSON) pour les projets afin de faciliter les mises à jour.
+
+Feature Focus :
+
+GitHub Integration : Les cartes projets doivent inclure des statistiques dynamiques (si possible) ou des liens directs vers les dépôts.
+
+Hybrid Storytelling : Créer une section visuelle comparant "Marketing Insights" vs "AI Logic".
+
+Project Showcase : Focus sur les projets IA (RAG, KNN, Predictions) avec une zone pour afficher les métriques de performance du modèle.
+
+UI/UX : * Inspiration : Linear.app / Vercel.
+
+Design : Dark mode sophistiqué, typographie monospace pour les sections "code", et inter pour le contenu pro.
+
+Responsive : Priorité mobile (lecture rapide par les recruteurs sur téléphone).
